@@ -4,8 +4,6 @@
 
 A first-person maze explorer written in C with MiniLibX, in the style of Wolfenstein 3D. It draws a 3D view from a 2D map with raycasting.
 
-![A brick room with animated torches and the minimap](docs/screenshot.png)
-
 ## Features
 
 - Textured walls, with a different image for each direction
